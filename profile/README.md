@@ -1,9 +1,14 @@
-# Anclave
+<p align="center">
+  <img src="https://github.com/anclavehq.png" width="96" alt="Anclave">
+</p>
 
-An open-source collective from France.
+<h1 align="center">Anclave</h1>
 
-## Projects
+<p align="center">An open-source collective from France.</p>
 
-**[Hangar](https://github.com/anclavehq/hangar)** · Self-hosted S3-compatible object storage. One binary, from a Raspberry Pi to a server, and identical data is only stored once. [hangar.mth.lc](https://hangar.mth.lc)
+<br>
 
-**[Zeste](https://github.com/anclavehq/zeste)** · Headless cookie consent for the web, built on the tarteaucitron.js service catalog. A framework-free core with Svelte, React and Vue bindings, and you bring your own UI.
+| Project | |
+|---|---|
+| **[Hangar](https://github.com/anclavehq/hangar)** | Self-hosted S3-compatible object storage. One binary, from a Raspberry Pi to a server. [Docs](https://hangar.mth.lc) |
+| **[Zeste](https://github.com/anclavehq/zeste)** | Headless cookie consent for the web, with Svelte, React and Vue bindings. Bring your own UI. |
