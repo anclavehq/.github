@@ -1,6 +1,6 @@
 <img src="banner.png" width="100%" alt="Anclave, an open-source collective from France.">
 
-<p align="center">Every project is free and keeps its own name and its own repository.</p>
+<p align="center">Free software, built in the open.</p>
 
 <br>
 
