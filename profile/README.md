@@ -1,13 +1,6 @@
-<p align="center">
-  <img src="https://github.com/anclavehq.png" width="96" alt="Anclave">
-</p>
+<img src="banner.png" width="100%" alt="Anclave, an open-source collective from France.">
 
-<h1 align="center">Anclave</h1>
-
-<p align="center">
-  An open-source collective from France.<br>
-  Every project is free and keeps its own name and its own repository.
-</p>
+<p align="center">Every project is free and keeps its own name and its own repository.</p>
 
 <br>
 
